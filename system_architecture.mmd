@@ -1,0 +1,8 @@
+flowchart LR
+    PHONE[Mobile Bluetooth Terminal] <-->|Bluetooth Classic SPP| ESP[ESP32 Controller]
+    ESP --> DRIVE[Motor Driver Channels]
+    DRIVE --> MOTORS[Four Geared DC Motors]
+    ESP --> SERVO[Two Servo Actuators]
+    ESP --> PUMPDRV[External MOSFET / Relay Driver]
+    PUMPDRV --> PUMP[Diaphragm Pump]
+    TANK[Water Tank] --> PUMP
